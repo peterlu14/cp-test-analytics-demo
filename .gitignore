@@ -1,0 +1,22 @@
+# Node / Next.js (web)
+web/node_modules/
+web/.next/
+web/out/
+web/*.tsbuildinfo
+web/public/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal engineering notes — kept local, not published
+docs/ENGINEERING_NOTES.md
+docs/ENGINEERING_NOTES.zh-TW.md
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,39 @@
+{
+  "total_measurements": 5040,
+  "total_fail": 65,
+  "overall_fail_rate": 0.0129,
+  "min_cpk": 0.8774,
+  "validation_mismatches": 0,
+  "worst_cpk": [
+    {
+      "lot_id": "DEMO-LOT-2026-002",
+      "test_item": "tpdLH",
+      "cpk": 0.8774,
+      "fail_rate": 0.0167
+    },
+    {
+      "lot_id": "DEMO-LOT-2026-005",
+      "test_item": "RP_ON",
+      "cpk": 0.9082,
+      "fail_rate": 0.0167
+    },
+    {
+      "lot_id": "DEMO-LOT-2026-002",
+      "test_item": "RP_ON",
+      "cpk": 0.9145,
+      "fail_rate": 0.0
+    },
+    {
+      "lot_id": "DEMO-LOT-2026-006",
+      "test_item": "RP_ON",
+      "cpk": 0.9177,
+      "fail_rate": 0.0083
+    },
+    {
+      "lot_id": "DEMO-LOT-2026-001",
+      "test_item": "tpdLH",
+      "cpk": 0.9191,
+      "fail_rate": 0.0083
+    }
+  ]
+}

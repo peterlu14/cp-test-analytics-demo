@@ -1,0 +1,8 @@
+product_code,test_item,condition,min_value,max_value,unit,spec_version
+DEMO-DRV-A,IDDH,"VDD = nominal, output high",2.0,5.0,mA,DEMO-SPEC-1.0
+DEMO-DRV-A,IDDL,"VDD = nominal, output low",1.5,4.0,mA,DEMO-SPEC-1.0
+DEMO-DRV-A,tpdLH,input low -> high,40.0,160.0,ns,DEMO-SPEC-1.0
+DEMO-DRV-A,tpdHL,input high -> low,40.0,160.0,ns,DEMO-SPEC-1.0
+DEMO-DRV-A,UVLO(+),VDD rising threshold,10.0,14.0,V,DEMO-SPEC-1.0
+DEMO-DRV-A,RP_ON,output pull-up on-resistance,0.5,2.0,ohm,DEMO-SPEC-1.0
+DEMO-DRV-A,IL,output floating leakage,-2.0,2.0,uA,DEMO-SPEC-1.0

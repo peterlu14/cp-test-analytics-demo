@@ -1,0 +1,62 @@
+[
+  {
+    "lot_id": "DEMO-LOT-2026-001",
+    "wafer_id": "W01",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-A",
+    "test_time": "2026-01-01T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 9,
+    "fail_rate": 0.0107
+  },
+  {
+    "lot_id": "DEMO-LOT-2026-002",
+    "wafer_id": "W02",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-B",
+    "test_time": "2026-01-02T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 6,
+    "fail_rate": 0.0071
+  },
+  {
+    "lot_id": "DEMO-LOT-2026-003",
+    "wafer_id": "W03",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-A",
+    "test_time": "2026-01-03T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 9,
+    "fail_rate": 0.0107
+  },
+  {
+    "lot_id": "DEMO-LOT-2026-004",
+    "wafer_id": "W04",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-B",
+    "test_time": "2026-01-04T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 9,
+    "fail_rate": 0.0107
+  },
+  {
+    "lot_id": "DEMO-LOT-2026-005",
+    "wafer_id": "W05",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-A",
+    "test_time": "2026-01-05T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 13,
+    "fail_rate": 0.0155
+  },
+  {
+    "lot_id": "DEMO-LOT-2026-006",
+    "wafer_id": "W06",
+    "product_code": "DEMO-DRV-A",
+    "machine_type": "DEMO-TESTER-B",
+    "test_time": "2026-01-06T08:00:00+00:00",
+    "measurement_count": 840,
+    "fail_count": 19,
+    "fail_rate": 0.0226
+  }
+]
